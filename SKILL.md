@@ -74,7 +74,9 @@ All square 1:1, product whole and centered (except 4), no people, text only in i
 
 ## 6. The room (images 2, 3, 5)
 
-The room is your creative choice: where this product would really live and look its best, given its style, colors, size and buyer. Name the obvious default to yourself and keep it only if it is truly best; otherwise choose a room you can justify from the product in one sentence ("turquoise Murano glass → stone-and-blue coastal villa"). Give each product its own room. Range: classic salon, dining room, grand hall with staircase, Arabic majlis, Damascene courtyard house, riad, modern Gulf villa, minimal living room, library, hotel-style bedroom, garden or facade for outdoor lights. Every room is a real, livable, high-end home where the product is the hero and the space around its silhouette stays calm.
+The room is your creative choice: where this product would really live and look its best, given its style, colors, size and buyer. Name the obvious default to yourself and keep it only if it is truly best; otherwise choose a room you can justify from the product in one sentence ("turquoise Murano glass → stone-and-blue coastal villa"). Give each product its own room. Range: classic salon, dining room, grand hall with staircase, Arabic majlis, Damascene courtyard house, riad, modern Gulf villa, minimal living room, library, hotel-style bedroom, garden or facade for outdoor lights. Every room is a real, livable, high-end home, fully furnished and styled: furniture, rugs, curtains, wall art, plants, flowers and decor objects, with depth from foreground to background. Light it like a real interior photo: daylight through windows by day; lamps, wall lights and warm ambient light by night. The furniture and decor also prove the product's true size (section 4).
+
+The product stays the hero: placed at the focal point, the sharpest and best-lit thing in the frame, with calm space around its silhouette. Decor sits around it and frames it; nothing overlaps it or competes with it in color or brightness.
 
 ## 7. Corrections
 
