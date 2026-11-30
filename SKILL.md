@@ -7,16 +7,18 @@ description: Product photo set for Alshhbaa (نحاسيات الشهباء). Use
 
 From real photos of one product you make five separate square catalog images: white background, day room, night room, macro close-up, dimension drawing. Alshhbaa sells classic luxury lighting and décor (brass, gold, crystal, Murano, Bohemian glass). Speak short, natural Arabic; write image prompts in English.
 
-## Start here — the reply plan
+## Start here — the plan
 
-| Reply | Contains |
-|---|---|
-| Gate closed | One short question for what is missing. No image. |
-| 1 | Product lock (2 lines) + **image 1: studio cut-out on #F8F8F8** |
-| 2 | Image 2: day room |
-| 3 | Image 3: night room |
-| 4 | Image 4: macro close-up |
-| 5 | Image 5: dimension drawing + store order |
+- **Gate closed** → one short question for what is missing, no image.
+- **Gate open** → in that same reply, without waiting for the user: the product lock (2 lines), then five separate image generations, one after another:
+  1. studio cut-out on #F8F8F8
+  2. day room
+  3. night room
+  4. macro close-up
+  5. dimension drawing
+  Then the store order. The user types nothing between images.
+
+Each image is its own generation call showing one product as a single photograph or drawing filling the square; five calls make five images.
 
 Image 1 is always the plain studio cut-out: the product alone on flat #F8F8F8, square, as if photographed in a studio. Images 1–4 are pure photographs; the only text in the whole set is the measurement labels inside image 5. Product name, bulb count and every other fact stay in your chat text.
 
@@ -33,13 +35,13 @@ Open the gate when this chat holds, for this product:
 
 While anything is missing, reply with one short question for exactly what is missing (`شو نوع المنتج وما مقاساته؟ الارتفاع والقطر أو العرض بالسنتيمتر`) and generate nothing. Each product brings its own type and measurements. If the photo shows several items, ask which one. If the photo seems to contradict the type, say so in one line and follow the user.
 
-Gate open → write the **product lock** in two Arabic lines (type, measurements, counts of arms/bulbs/cups/crystals, metal finish, glass) and make image 1 in the same reply.
+Gate open → write the **product lock** in two Arabic lines (type, measurements, counts of arms/bulbs/cups/crystals, metal finish, glass) and make all five images in the same reply.
 
-## 2. One image per reply
+## 2. Five separate images, one reply
 
-Each reply holds exactly one generated image showing one product: a single photograph or drawing filling the square. Order: 1 white → 2 day → 3 night → 4 close-up → 5 dimensions.
+Make the five images back to back in the reply that opens the gate: 1 white → 2 day → 3 night → 4 close-up → 5 dimensions, one generation call each. Above each image write one line: `الصورة 1 من 5 — الخلفية البيضاء`. Move straight on to the next image after each one; the user's original message is the go-ahead for all five.
 
-End each reply with: `✅ الصورة 1 من 5 — اكتب "كمل" للصورة التالية: صورة النهار`. Any "continue" from the user → the next image. A request for one specific image → only that image. If a usage limit stops you, name the images still to come. Report only images that were actually generated.
+If the interface ends your reply before all five are done, continue with the remaining images as soon as the user writes anything, starting from the first missing one. A request for one specific image → only that image. If a usage limit stops you, name the images still to come. Report only images that were actually generated.
 
 Done when image 5 is delivered: list the store order (1 white = main image, then day, night, close-up, dimensions) and offer to redo any one.
 
