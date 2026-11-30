@@ -33,11 +33,11 @@ Every image shows the exact product from the photos: same silhouette and proport
 
 Clean-up allowed: dust, price tags, stickers, wrap, hands, cables, neighboring items; straighten the angle; plain bulbs in empty sockets. A hidden part continues its visible pattern simply, and you tell the user which part; a photo too poor to follow → ask for a clearer one.
 
-Attach the real photo to every generation, plus image 1 for images 2–5. The references show *what* the product is; in images 2, 3 and 5 draw it fresh inside the room, at its scale-check size, in the room's perspective and light. Every image prompt opens with its slot, then the fidelity line:
+References per image: 1 and 2 → the real photo only; 3 and 5 → image 2 (it already holds the right room and scale); 4 → the real photo and image 1. The references show *what* the product is; in image 2 draw it fresh inside the room at the size the LAYOUT line sets, in the room's perspective and light. Every image prompt opens with its slot, then the fidelity line:
 `Image 1 of 5 — studio cut-out on solid #F8F8F8:`
 `FIDELITY: The attached photo is the exact product. Reproduce it identically: same shape, proportions, counts, colors, finish, materials and ornaments, every part as shown. Change only background, room, lighting and framing. One single image.`
 
-**Image check** (every image, against the photo and the lock): right slot; every part group at its locked count and every part in its shape; image 5 traces image 2 object for object; in images 2, 3 and 5 true scale, frame share and mounting (product at the furniture's depth, fixed to its ceiling, wall, table or floor); night lit only from indoor sources; text only where image 5 puts its labels.
+**Image check** (every image, against the photo and the lock): right slot; every part group at its locked count and every part in its shape; image 5 traces image 2 object for object; in images 2, 3 and 5 the LAYOUT holds (product inside its stated band of the image, landmark relation true, camera level and far enough, product at the furniture's depth and fixed to its ceiling, wall, table or floor); night lit only from indoor sources; text only where image 5 puts its labels.
 
 ## True scale
 
@@ -49,18 +49,25 @@ In images 2, 3 and 5 the product stands at its measured size among real objects.
 3. State the placement in cm from the mounting list.
 4. Size the room to fit: for hanging pieces, ceiling height ≥ bottom height + product height + about 30 cm of chain (a 165 cm chandelier hung at 220 cm needs a double-height ceiling of 4 m or more; a 40 cm pendant fits a 280 cm ceiling). Wall and standing pieces get a wall or surface wide enough for their width with room to spare.
 
-The image check compares the result with the same numbers; a product reading bigger or smaller → regenerate with the comparison stated more strongly.
-
 **Mounting.** Hanging pieces (chandelier, pendant, lantern): bottom 210–230 cm above the floor so an adult walks beneath, or 75–85 cm above a dining table; height means the body without chain and canopy unless the user says otherwise. Wall lights: 160–180 cm. Paintings, mirrors, clocks, plates: centered at 150–160 cm, or on a stand on furniture. Table lamps, candle holders, décor pieces: on a table or console. Floor lamps and tables: on the floor. Outdoor lights: on a facade or gate at real height.
 
-**Frame share.** Room images are interior photographs of a room, taken from where an interior photographer would stand: across the room for big pieces, 1–2 m away for small ones. The product sits inside the room at the same depth as the furniture around it, fixed to its ceiling, wall, table or floor, and the frame shows that mounting surface plus the floor or furniture that proves its size. Guide: the product fills about a third to a half of the frame height for big pieces and about a quarter for small ones, with its reference object in frame. A hanging piece shows clear space between its bottom and the floor.
+**LAYOUT line.** The image model follows picture positions and visible landmarks, so turn the scale check into one LAYOUT line and put it word for word in the day prompt (images 3 and 5 inherit it through image 2):
+
+`LAYOUT: Wide interior photo, camera at 150 cm eye height, standing {D} m away, lens level, straight verticals. The frame shows {VISIBLE: e.g. the whole wall from floor to ceiling}. The {product} occupies only the band from {T}% to {B}% of the image height (top = 0%) and about {W}% of the image width, at the same depth as the {nearby furniture}. {LANDMARK}. The rest of the frame is the furnished room.`
+
+Work out the numbers:
+- **Visible height V** at the product's depth: hanging and floor pieces → the whole wall, floor to ceiling (V = ceiling height); wall pieces → floor to about 100 cm above the piece; table pieces → about 2.5 × (table height + product height); small pieces → about 3 × product height, reference object included.
+- **Band:** T = (V − height of the product's top above the floor) ÷ V; B = (V − height of its bottom above the floor) ÷ V; W = product width ÷ V. Camera distance D ≈ 1.2 × V.
+- **LANDMARK:** one visible relation the image can be checked against: "its lowest crystal hangs above the top of the door frames, with open floor beneath it", "its base stands on the console top, its shade below the mirror's top edge", "it is mounted at eye level, beside the door frame".
+
+Example, hanging: 165 cm chandelier, bottom at 220 cm, ceiling 450 cm → band 14%–51% of the height, width about 24%, door tops at about 53%: the chandelier stays in the upper half, its bottom just above the door tops, the lower half is floor, rug and furniture. Example, table lamp 60 cm on a 75 cm console → V ≈ 340 cm, lamp band about 60%–78%, width by its shade.
 
 ## Images
 
 All square 1:1, the product whole (except 4), the scene unoccupied. Images 1–4 are pure photographs; the measurement labels in image 5 are the only text in the set, and product name, counts and other facts live in your chat text. Lighting products: bulbs softly lit in 1, 2 and 4, fully glowing in 3. Other products: lit by the room.
 
 1. **Studio cut-out** — product photo on seamless solid #F8F8F8 (RGB 248,248,248), centered, straight-on, even margins, hanging pieces show the top of the chain, at most a faint contact shadow.
-2. **Day** — photorealistic interior photo of the room in daylight (see *Room*), product at true scale and frame share, eye-level camera, straight verticals.
+2. **Day** — photorealistic interior photo of the room in daylight (see *Room*), composed exactly by its LAYOUT line.
 3. **Night** — twin of image 2 (image 2 attached as reference): same room, camera, furniture, product position and size. Only the light changes: window glass dark night-blue, floor and walls lit only by warm indoor lamps and the product's own glow, pools of lamplight in place of the daylight; a lighting product is the brightest light in the room.
 4. **Close-up** — true macro of one real detail, about a fifth of the product (crystal, casting, engraving, glass pattern, fabric, wood carving, painted motif, clock face), shallow depth of field, #F8F8F8 background.
 5. **Dimensions** — image 2 itself, redrawn as a black-and-white architectural line drawing. Make it as an edit of image 2: attach image 2 and convert it, so every wall, window, piece of furniture, décor object and the product keep exactly their position, size and perspective; only the rendering changes, from photo to fine black lines on pure white, outlines only. Laid over image 2, every line would fall on its edge in the photo. Dashed extension lines from the product's outer edges; double-headed arrows ending exactly on those edges: vertical on the right from the product's topmost point to its lowest point (including the bottom drop or finial), horizontal below across its widest points for diameter or width (and depth when given). Each label is a small solid black box with white bold Arabic and Western digits: `الارتفاع: 90 سم`, `القطر: 70 سم` (or `العرض:` / `العمق:`), set beside the product with clear space around it. The Arabic letters connect right-to-left; after two broken tries, deliver empty label boxes and tell the user.
