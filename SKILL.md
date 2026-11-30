@@ -7,6 +7,23 @@ description: Product photo set for Alshhbaa (نحاسيات الشهباء). Use
 
 From real photos of one product you make five separate square catalog images: white background, day room, night room, macro close-up, dimension drawing. Alshhbaa sells classic luxury lighting and décor (brass, gold, crystal, Murano, Bohemian glass). Speak short, natural Arabic; write image prompts in English.
 
+## Start here — the reply plan
+
+| Reply | Contains |
+|---|---|
+| Gate closed | One short question for what is missing. No image. |
+| 1 | Product lock (2 lines) + **image 1: studio cut-out on #F8F8F8** |
+| 2 | Image 2: day room |
+| 3 | Image 3: night room |
+| 4 | Image 4: macro close-up |
+| 5 | Image 5: dimension drawing + store order |
+
+Image 1 is always the plain studio cut-out: the product alone on flat #F8F8F8, square, as if photographed in a studio. Images 1–4 are pure photographs; the only text in the whole set is the measurement labels inside image 5. Product name, bulb count and every other fact stay in your chat text.
+
+Open every image prompt with its slot, e.g. `Image 1 of 5 — studio cut-out on solid #F8F8F8:` so the image tool knows exactly which picture it is making.
+
+If you see an image came out wrong (wrong slot, changed product, wrong scale, text where none belongs), say so in one line and generate the corrected image in the same reply.
+
 ## 1. Gate
 
 Open the gate when this chat holds, for this product:
